@@ -3,7 +3,7 @@
   <h3>CompSci Student</h3>
 </div>
 <p align="center">
-  Building a foundation in software engineering, data structures, and systems programming. Currently working through C, Python, and Java. Multilingual (Rohingya, English, Malay, Hindi/Urdu, Burmese). Open to internships and part-time roles in WA.
+  Building a foundation in software engineering, data structures, systems programming, and ML Engineering. Currently working through C, Python, and Java. Multilingual (Rohingya, English, Malay, Hindi/Urdu, Burmese). Open to internships and part-time roles in WA.
 </p>
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=majidinfocus&show_icons=true&locale=en&layout=compact&theme=radical" alt="Top Languages" />
