@@ -28,8 +28,6 @@ A terminal maze game with a dynamic 2D map, an enemy that patrols by corridor ru
 **[Hospital Equipment Maintenance Assistant](https://github.com/MajidInFocus/Hospital-Equipment-Maintenance-Assistant.git)** · Java
 A command-line tool that flags which hospital equipment is due for service. No collections or date libraries: hand-built date validation, CSV loading that skips and logs bad rows, and a timestamped audit log.
  
-The code for these is private because they were assessed university work. Each README shows what the project does, and I'm happy to share the code on request.
- 
 ### Earlier projects
  
 - **Subject Management System** · Java, Swing, MySQL. A desktop app with role-based dashboards for course registration, subject assignment and student–teacher interaction, with user login and a MySQL database I designed.
