@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Mj 👋</h1>
  
 <p align="center">
-  <b>Nur Majid · Computer Science student at Curtin University, Perth</b><br>
+  <b>CompScie student at Curtin University, Perth</b><br>
   Expected to graduate late 2027 · Looking for an internship or part-time IT role in WA for 2027
 </p>
  
 <p align="center">
   <a href="https://www.linkedin.com/in/majidinfocus"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:itsmemjharris@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:nurmajid.norkalam@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
  
 I like building things from the ground up: data structures without the standard library, a C game where I handle all the memory myself, and a computer vision pipeline that reads medical devices from photos. I'm most interested in machine learning, computer vision and health tech.
