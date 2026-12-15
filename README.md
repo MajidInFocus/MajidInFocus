@@ -32,9 +32,3 @@
 - Subject Management System: Java + Swing + MySQL. Role-based dashboards for course registration, subject assignments, and student-teacher interactions. User auth, database design, and a desktop GUI.
 - Public Scheduling System UI: Java desktop UI for managing public bus and train schedules. Schedule management, booking flows, and admin dashboard. Frontend complete; backend integration in progress.
 - Train Ticketing System: Python. My first project, built while preparing for IGCSE Computer Science. CLI for viewing train times, purchasing tickets, and end-of-day reports.
-
-🌱 Currently learning
-
-IBM ML
-DSA
-Unix and C Programming
