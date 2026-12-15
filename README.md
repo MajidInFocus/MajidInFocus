@@ -16,16 +16,16 @@ Before moving to Australia, I tutored Cambridge maths, physics and computer scie
  
 ### Featured projects
  
-**[Medical Device Reader](https://github.com/majidinfocus/medical-device-reader)** · Python, YOLOv8, OpenCV, scikit-learn
+**[Medical Device Reader](https://github.com/MajidInFocus/Medical-Device-Reader.git)** · Python, YOLOv8, OpenCV, scikit-learn
 Reads blood pressure monitors and analogue thermometers from photos. A fine-tuned YOLOv8 detector finds the device, then classical computer vision straightens the display and reads the numbers. All 5 validation images read correctly, 0.977 mAP50 on the detector's test set.
  
-**[ZipRide Dispatch System](https://github.com/majidinfocus/zipride-dispatch-system)** · Python, NumPy
+**[ZipRide Dispatch System](https://github.com/MajidInFocus/ZipRide-Dispatch-System.git)** · Python, NumPy
 A ride-hailing dispatch backend with every data structure written from scratch: a road graph with Dijkstra, a double-hashing hash table, a max-heap scheduler and merge sort vs quick sort benchmarks.
  
-**[Labyrinth: Treasure Hunter](https://github.com/majidinfocus/labyrinth-treasure-hunter)** · C89, Make, Linux
+**[Maze Game with C](https://github.com/MajidInFocus/Treasure-Hunter-MazeGameWithC.git)** · C89, Make, Linux
 A terminal maze game with a dynamic 2D map, an enemy that patrols by corridor rules, and unlimited undo built on a generic linked list.
  
-**[Hospital Equipment Maintenance Assistant](https://github.com/majidinfocus/hospital-equipment-assistant)** · Java
+**[Hospital Equipment Maintenance Assistant](https://github.com/MajidInFocus/Hospital-Equipment-Maintenance-Assistant.git)** · Java
 A command-line tool that flags which hospital equipment is due for service. No collections or date libraries: hand-built date validation, CSV loading that skips and logs bad rows, and a timestamped audit log.
  
 The code for these is private because they were assessed university work. Each README shows what the project does, and I'm happy to share the code on request.
