@@ -16,22 +16,24 @@ Before moving to Australia, I tutored Cambridge maths, physics and computer scie
  
 ### Featured projects
  
-**[Medical Device Reader](https://github.com/MajidInFocus/Medical-Device-Reader.git)** · Python, YOLOv8, OpenCV, scikit-learn
+**[Medical Device Reader](https://github.com/MajidInFocus/Medical-Device-Reader.git)** Python, YOLOv8, OpenCV, scikit-learn <br>
 Reads blood pressure monitors and analogue thermometers from photos. A fine-tuned YOLOv8 detector finds the device, then classical computer vision straightens the display and reads the numbers. All 5 validation images read correctly, 0.977 mAP50 on the detector's test set.
  
-**[ZipRide Dispatch System](https://github.com/MajidInFocus/ZipRide-Dispatch-System.git)** · Python, NumPy
+**[ZipRide Dispatch System](https://github.com/MajidInFocus/ZipRide-Dispatch-System.git)** Python, NumPy <br>
 A ride-hailing dispatch backend with every data structure written from scratch: a road graph with Dijkstra, a double-hashing hash table, a max-heap scheduler and merge sort vs quick sort benchmarks.
  
-**[Maze Game with C](https://github.com/MajidInFocus/Treasure-Hunter-MazeGameWithC.git)** · C89, Make, Linux
+**[Maze Game with C](https://github.com/MajidInFocus/Treasure-Hunter-MazeGameWithC.git)** C89, Make, Linux <br>
 A terminal maze game with a dynamic 2D map, an enemy that patrols by corridor rules, and unlimited undo built on a generic linked list.
  
-**[Hospital Equipment Maintenance Assistant](https://github.com/MajidInFocus/Hospital-Equipment-Maintenance-Assistant.git)** · Java
+**[Hospital Equipment Maintenance Assistant](https://github.com/MajidInFocus/Hospital-Equipment-Maintenance-Assistant.git)** Java <br> 
 A command-line tool that flags which hospital equipment is due for service. No collections or date libraries: hand-built date validation, CSV loading that skips and logs bad rows, and a timestamped audit log.
  
 ### Earlier projects
  
-- **Subject Management System** · Java, Swing, MySQL. A desktop app with role-based dashboards for course registration, subject assignment and student–teacher interaction, with user login and a MySQL database I designed.
-- **Public Scheduling System UI** · Java. A desktop interface for bus and train schedules, with booking flows and an admin dashboard. Front end complete, backend not yet connected.
+- **Subject Management System**  Java, Swing, MySQL <br>
+  A desktop app with role-based dashboards for course registration, subject assignment and student–teacher interaction, with user login and a MySQL database I designed.
+- **Public Scheduling System UI** Java <br>
+  A desktop interface for bus and train schedules, with booking flows and an admin dashboard. Front end complete, backend not yet connected.
  
 ### Tools I've used in projects
  
