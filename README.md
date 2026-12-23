@@ -2,7 +2,7 @@
  
 <p align="center">
   <b>CompScie student at Curtin University, Perth</b><br>
-  Expected to graduate late 2027 · Looking for an internship or part-time IT role in WA for 2027
+  Expected to graduate late 2027 | Looking for an internship or part-time IT role in WA for 2027
 </p>
  
 <p align="center">
